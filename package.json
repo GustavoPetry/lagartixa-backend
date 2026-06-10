@@ -1,0 +1,14 @@
+{
+  "name": "lagartixa-bike-fit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional com agendamento online para Lagartixa Bike Fit.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
